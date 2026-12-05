@@ -1,0 +1,15 @@
+# MATLAB
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+codegen/
+# Dữ liệu sinh ra khi chạy
+taught_points.mat
+*.mp4
+*.avi
+# Hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store
